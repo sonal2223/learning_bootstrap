@@ -13,7 +13,7 @@ The website provides users with information about laptops, brands, categories, s
 * 💻 Laptop categories.
 * 🏷️ Popular laptop brands.
 * 🛠️ Services section.
-* 📖 Laptop buying guide
+* 📖 Laptop buying guide.
 * ❓ FAQ section
 * 📞 Contact page
 * 🎧 Customer support page
