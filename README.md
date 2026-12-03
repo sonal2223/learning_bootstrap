@@ -15,7 +15,7 @@ The website provides users with information about laptops, brands, categories, s
 * 🛠️ Services section.
 * 📖 Laptop buying guide.
 * ❓ FAQ section.
-* 📞 Contact page
+* 📞 Contact page.
 * 🎧 Customer support page
 * 🔒 Privacy Policy
 * 📋 Terms & Conditions
