@@ -19,7 +19,7 @@ The website provides users with information about laptops, brands, categories, s
 * 🎧 Customer support page.
 * 🔒 Privacy Policy.
 * 📋 Terms & Conditions.
-* 🎨 Custom CSS enhancements
+* 🎨 Custom CSS enhancements.
 * 🎬 Video integration
 * 🖼️ Image and logo assets
 * 📐 Bootstrap Grid System examples
