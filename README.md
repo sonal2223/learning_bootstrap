@@ -23,7 +23,7 @@ The website provides users with information about laptops, brands, categories, s
 * 🎬 Video integration.
 * 🖼️ Image and logo assets.
 * 📐 Bootstrap Grid System examples.
-* 📦 Bootstrap Container examples
+* 📦 Bootstrap Container examples.
 
 ## 📂 Project Structure
 
